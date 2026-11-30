@@ -1,6 +1,6 @@
 module github.com/Kong/shared-speakeasy/planmodifiers/suppress_zero_null
 
-go 1.24.1
+go 1.26.10
 
 require github.com/hashicorp/terraform-plugin-framework v1.17.0
 
